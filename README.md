@@ -11,7 +11,7 @@ Fullstack Developer • Elixir Enthusiast • AI Explorer
 ```elixir
 defmodule Lolo do
   def focus, do: ["Functional Programming", "AI", "Databases"]
-  def vibe, do: "Build fast. Be weird. Learn constantly."
+  def vibe, do: "Build stuff and be weird. Always learning."
 end
 ```
 
